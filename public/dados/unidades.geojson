@@ -1,0 +1,2953 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6501132695",
+    "nome": "Centro de Educação Infantil Dinorá Gondim Lins Aragão",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Cidade José Euclides",
+    "endereco": "Avenida Ministro César Cals",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.377537,
+     -3.678397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487733",
+    "nome": "Centro de Educação Infantil Dolores Lustosa",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Cohab III",
+    "endereco": "Rua Raimundo Nonato dos Santos, 2",
+    "telefone": "+55 88 3614 5891",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.372213,
+     -3.671167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487736",
+    "nome": "Centro de Educação Infantil Domingos Olímpio",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Vila União",
+    "endereco": "Rua Primeiro de Janeiro",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.373284,
+     -3.680486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6501132696",
+    "nome": "Centro de Educação Infantil Irmã Anísia Rocha",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Sumaré",
+    "endereco": "Rua Arco Verde",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.365189,
+     -3.699427
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469961951",
+    "nome": "Centro de Educação Infantil Jacyra Pimentel Gomes",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Sinhá Sabóia",
+    "endereco": "Rua Rio Negro",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.336949,
+     -3.702808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-737325686",
+    "nome": "Centro de Educação Infantil Jean Torez Trindade",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Cohab II",
+    "endereco": "Rua Engenheiro José Figueiredo, 853",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.329969,
+     -3.706465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487737",
+    "nome": "Centro de Educação Infantil José Lourenço da Silva",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Rua Pintor Lemos",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.356252,
+     -3.695901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487740",
+    "nome": "Centro de Educação Infantil Maria Menezes Cristino",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Padre Palhano",
+    "endereco": "Rua Vicente Correia de Sá",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.370469,
+     -3.695436
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6501132717",
+    "nome": "Centro de Educação Infantil Miguel Jocélio Alves da Silva",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Residencial Nova Caiçara",
+    "endereco": "Avenida dos Resedás",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.378311,
+     -3.667791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487732",
+    "nome": "Centro de Educação Infantil Professor Arry Rocha de Oliveira",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Alto da Brasília",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340948,
+     -3.674374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487739",
+    "nome": "Centro de Educação Infantil Professora Maria José Carneiro",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Sumaré",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.363799,
+     -3.696376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-658946197",
+    "nome": "Centro de Educação Infantil Professora Maria Luciana Lopes Lima",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Cidade Gerardo Cristino de Menezes",
+    "endereco": "Rua São Sebastião, 945",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.341862,
+     -3.70628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487741",
+    "nome": "Centro de Educação Infantil Tereza Rodrigues dos Santos",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Novo Recanto",
+    "endereco": "Rua A1",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.339071,
+     -3.663492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487748",
+    "nome": "Centro de Educação Infantil Terezinha Rodrigues da Silva",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Sinhá Sabóia",
+    "endereco": "Rua Castelo Branco",
+    "telefone": "+55 88 3614 3905",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.332922,
+     -3.704477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487743",
+    "nome": "Centro de Educação Infantil Terezinha de Jesus Ponte Aragão",
+    "grupo": "educacao",
+    "tipo": "Educação infantil",
+    "rede": "Pública",
+    "bairro": "Domingos Olímpio",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.367324,
+     -3.682791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-462230333",
+    "nome": "Centro de Educação à Distância - CED",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.339603,
+     -3.683186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6775711324",
+    "nome": "Claretiano - Polo Sobral",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Privada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344503,
+     -3.683143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6775711318",
+    "nome": "Faculdade Ieducare",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Avenida Dom José",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.343432,
+     -3.683657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-736348316",
+    "nome": "Faculdade Luciano Feijão - FLF",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Privada",
+    "bairro": "Dom Expedito",
+    "endereco": "Rua Antônio Rodrigues Magalhães, 400",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.348497,
+     -3.701091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-462230334",
+    "nome": "Faculdade de Medicina - UFC",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "Jocely Dantas de Andrade Torres",
+    "endereco": "Rua Comandante Maurocélio Rocha Pontes, 100",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.336819,
+     -3.681473
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-462230332",
+    "nome": "IFCE e UVA - Campus Cidao",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340596,
+     -3.68381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6496342779",
+    "nome": "Instituto de Estudos e Pesquisas do Vale do Acaraú - IVA",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Não informada",
+    "bairro": "Centro",
+    "endereco": "Rua Randal Pompeu, 129",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.348405,
+     -3.691758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-471155642",
+    "nome": "UFC - Campus do Mucambinho",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Coronel Estanislau Frota, 563",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.354865,
+     -3.693402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-658946203",
+    "nome": "UNINTA Centro Universitário",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Privada",
+    "bairro": "Dom Expedito",
+    "endereco": "Rua Coronel Antônio Rodrigues Magalhães, 359",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.343671,
+     -3.694939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-736348300",
+    "nome": "UNOPAR - Polo Sobral",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Avenida Dom José Tupinambá da Frota",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.347855,
+     -3.687912
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-462230335",
+    "nome": "UVA - Campus Derby (Centro de Ciências da Saúde)",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.336814,
+     -3.681034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-446226885",
+    "nome": "UVA - Campus Junco (Centro de Ciências Humanas-CCH)",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "Junco",
+    "endereco": "Avenida John Sanford",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.3695,
+     -3.674126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-240827019",
+    "nome": "Universidade Estadual Vale do Acaraú - Campus Betânia",
+    "grupo": "educacao",
+    "tipo": "Ensino superior",
+    "rede": "Pública",
+    "bairro": "Betânia",
+    "endereco": "Avenida da Universidade, 850",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340367,
+     -3.676834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-756941663",
+    "nome": "EEEP Dom Walfrido Teixeira Vieira",
+    "grupo": "educacao",
+    "tipo": "Ensino técnico/profissional",
+    "rede": "Pública",
+    "bairro": "Parque Silvana",
+    "endereco": "Rua Doutor Paulo de Almeida Sanford",
+    "telefone": "+55 88 3677 4295",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.354093,
+     -3.670657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539723993",
+    "nome": "EEEP Lysia Pimentel Gomes",
+    "grupo": "educacao",
+    "tipo": "Ensino técnico/profissional",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Avenida John Sanford",
+    "telefone": "+55 88 3677 4619",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.375407,
+     -3.666386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-446439597",
+    "nome": "EEEP Monsenhor Aloísio Pinto",
+    "grupo": "educacao",
+    "tipo": "Ensino técnico/profissional",
+    "rede": "Pública",
+    "bairro": "Cidade Gerardo Cristino de Menezes",
+    "endereco": "Avenida Monsenhor Aloísio Pinto",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.34309,
+     -3.705797
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-11851433530",
+    "nome": "Instituto Poiésis de Gestalt-terapia",
+    "grupo": "educacao",
+    "tipo": "Ensino técnico/profissional",
+    "rede": "Privada",
+    "bairro": "Junco",
+    "endereco": "Rua Antônio Albuquerque Lopes, 797",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.364383,
+     -3.67582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1005204841",
+    "nome": "SESI / SENAI Sobral",
+    "grupo": "educacao",
+    "tipo": "Ensino técnico/profissional",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.359806,
+     -3.676789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-758713217",
+    "nome": "CEJA  Professora Cecy Cialdini",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Oriano Mendes, 455",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.345464,
+     -3.689086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6775711325",
+    "nome": "Colégio Coração de Jesus",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344744,
+     -3.683625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-603124894",
+    "nome": "Colégio Farias Brito Sobralense",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Rua Doutor Figueiredo Rodrigues, 426",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.345127,
+     -3.684406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-603130191",
+    "nome": "Colégio Luciano Feijão",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Avenida Dom José Tupinambá da Frota, 597",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344292,
+     -3.685037
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-736348304",
+    "nome": "Colégio Maria Imaculada",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Rua Conselheiro José Júlio, 145",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.354813,
+     -3.690311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-4642168965",
+    "nome": "Colégio Martins",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Sinhá Sabóia",
+    "endereco": "Rua Vitória",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.334936,
+     -3.704935
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-603130188",
+    "nome": "Colégio Santana",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Avenida Dom José Tupinambá da Frota",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.349045,
+     -3.688803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487753",
+    "nome": "Colégio Sobralense de Tempo Integral Maria Dias Ibiapina",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cohab III",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.371137,
+     -3.667684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-538824093",
+    "nome": "Colégio Sobralense de Tempo Integral Maria Dorilene Arruda Aragão",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cidade Gerardo Cristino de Menezes",
+    "endereco": "Avenida Monsenhor Aloísio Pinto",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.342307,
+     -3.708552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487752",
+    "nome": "Colégio Sobralense de Tempo Integral Maria de Fátima Souza Silva",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Caracará",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.02063,
+     -3.713709
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-399650796",
+    "nome": "Colégio Sobralense de Tempo Integral Maria de Lourdes Vasconcelos",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Aracatiaçu",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.022991,
+     -3.878971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-471155645",
+    "nome": "EEFM Luís Felipe",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Junco",
+    "endereco": "Rua Coronel José Sivestre, 760",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.357284,
+     -3.682217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-758713216",
+    "nome": "EEFM Sinhá Sabóia",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Dom Expedito",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.346956,
+     -3.694624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539301280",
+    "nome": "EEM Doutor João Ribeiro Ramos",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Tabelião Ildefonso Cavalcante",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.354588,
+     -3.690676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6501132763",
+    "nome": "EEM Israel Leocadio de Vasconcelos",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Aracatiaçu",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.022922,
+     -3.879668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539279624",
+    "nome": "EEM Professor Arruda",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Coronel Mont 'Alverne, 546",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.347715,
+     -3.686044
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469961970",
+    "nome": "EEMTI Dom José Tupinambá da Frota",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Avenida Doutor Guarani, 1100",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.33871,
+     -3.681253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469581443",
+    "nome": "EEMTI Monsenhor José Gerardo Ferreira Gomes",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cohab I",
+    "endereco": "Rua J, Quadra 16, 123",
+    "telefone": "+55 88 3677 4292",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.332794,
+     -3.708497
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539279621",
+    "nome": "EEMTI Professora Carmesina Ferreira Gomes",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Sumaré",
+    "endereco": "Rua das Flores",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.365085,
+     -3.701391
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487725",
+    "nome": "Escola Antenor Naspolini",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Dom José",
+    "endereco": "Rua Prefeito Jeronimo Prado",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.363496,
+     -3.693053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487728",
+    "nome": "Escola Antônio Mendes Carneiro de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Alto da Expectativa",
+    "endereco": "Avenida José Euclides Ferreira Gomes, 693",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.350619,
+     -3.67656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539442886",
+    "nome": "Escola Caic Raimundo Pimentel Gomes de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Alto da Brasília",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344626,
+     -3.673391
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1119973344",
+    "nome": "Escola Companhia das Crianças",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Pedrinhas",
+    "endereco": "Rua Eurípedes Ferreira Gomes, 219",
+    "telefone": "+55 88 2021 6995",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.339331,
+     -3.686882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487730",
+    "nome": "Escola Coronel Araújo Chaves de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Bilheira",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.044597,
+     -4.010837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487750",
+    "nome": "Escola Coronel Francisco Aguiar de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Aracatiaçu",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.022174,
+     -3.875674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645957",
+    "nome": "Escola Coronel José Leôncio de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Baracho",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.52482,
+     -3.701561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645941",
+    "nome": "Escola Deliza Lopes de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Patos",
+    "endereco": "Rua dos Patos",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.031594,
+     -3.759594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645944",
+    "nome": "Escola Deputado Francisco Monte de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Taperuaba",
+    "endereco": "Rua Francisco Monte",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -39.946184,
+     -4.082475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645962",
+    "nome": "Escola Deputado Pery Frota de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Patriarca",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.273849,
+     -3.594561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487738",
+    "nome": "Escola Dinorah Thomás Ramos de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Rua Pintor Lemos",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.355857,
+     -3.696697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487726",
+    "nome": "Escola Doutor Antônio Custódio de Azevedo de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Aprazível",
+    "endereco": "Rua Dep. Antonio Custodio de Azedevo",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.55727,
+     -3.752027
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645942",
+    "nome": "Escola Edgar Linhares de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Nova Caiçara",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.379961,
+     -3.667103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-4448538248",
+    "nome": "Escola Eduardo Barreto",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -39.944522,
+     -4.084571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-259672799",
+    "nome": "Escola Elpídio Ribeiro da Silva de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Rua Antônio Gomes Parente",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.618363,
+     -3.784603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487742",
+    "nome": "Escola Emílio Sendim de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Domingos Olímpio",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.365102,
+     -3.683551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645947",
+    "nome": "Escola Frederico Auto Correia de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Vassouras-Taperuaba",
+    "endereco": "Rua Antonino Nel",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -39.960899,
+     -4.074734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645943",
+    "nome": "Escola Joaquim Barreto Lima de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.458392,
+     -3.774722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6502711296",
+    "nome": "Escola José Ermírio de Moraes de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Padre Ibiapina",
+    "endereco": "Avenida Senador José Ermírio de Moraes, 1622",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.370851,
+     -3.691136
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645955",
+    "nome": "Escola José Euclides Ferreira Gomes Junior",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Jordão",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.487993,
+     -3.668223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645953",
+    "nome": "Escola José Inácio Gomes Parente de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Jordão",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.482998,
+     -3.668404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539279622",
+    "nome": "Escola José Parente Prado de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Sumaré",
+    "endereco": "Rua Santa Marta, 100",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.36618,
+     -3.701008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645952",
+    "nome": "Escola José da Matta e Silva de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Avenida do Contorno",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.356767,
+     -3.67883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645958",
+    "nome": "Escola Leonília Gomes Parente de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Jaibaras",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.502562,
+     -3.774606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645956",
+    "nome": "Escola Maria José Ferreira Gomes",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "Rua Juscelino Kubitshek",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.36841,
+     -3.693127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645964",
+    "nome": "Escola Maria Yêdda Félix Frota Mont'Alverne de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cidade Doutor José Euclides Ferreira Gomes",
+    "endereco": "Rua Ayrton Senna, 300",
+    "telefone": "+55 88 3614 1735",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.373516,
+     -3.671834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-722349432",
+    "nome": "Escola Maria do Carmo Andrade",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Pedrinhas",
+    "endereco": "Rua Maria do Carmo Andrade, 135",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.341725,
+     -3.687372
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-446226886",
+    "nome": "Escola Ministro Jarbas Passarinho",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Junco",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.368943,
+     -3.674714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645960",
+    "nome": "Escola Mocinha Rodrigues de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Rua Evangelista Saboia",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.37145,
+     -3.676097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469988514",
+    "nome": "Escola Netinha Castelo",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Junco",
+    "endereco": "Avenida John Sanford",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.363171,
+     -3.679354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1157764773",
+    "nome": "Escola Odete Barroso de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.017067,
+     -3.71525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539048714",
+    "nome": "Escola Osmar de Sá Ponte",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.357811,
+     -3.69009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487745",
+    "nome": "Escola Padre Osvaldo Carneiro Chaves de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Dom Expedito",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.341372,
+     -3.694352
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645961",
+    "nome": "Escola Padre Palhano de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Padre Palhano",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.368187,
+     -3.696009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-440881737",
+    "nome": "Escola Paulo Aragão de Ensino Fundamental e Educação Infantil",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cohab II",
+    "endereco": "Rua Caetano Figueiredo",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.329391,
+     -3.702954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487744",
+    "nome": "Escola Prefeito Jose Euclides Ferreira Gomes Júnior",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Não informada",
+    "bairro": "Domingos Olímpio",
+    "endereco": "Avenida Humberto Lopes",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.362835,
+     -3.684171
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-446226887",
+    "nome": "Escola Professor Gerardo Rodrigues de Albuquerque",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Junco",
+    "endereco": "Avenida John Sanford",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.368668,
+     -3.672377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1060321878",
+    "nome": "Escola Raimundo Nonato de Sales",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Salgado dos Machados",
+    "endereco": "Rodovia CE 179",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344208,
+     -3.777729
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645959",
+    "nome": "Escola Raimundo Santana de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Jaibaras",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.49925,
+     -3.786867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539061045",
+    "nome": "Escola Raul Monte de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Alto da Brasília",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.343545,
+     -3.677182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469554456",
+    "nome": "Escola Senador Carlos Jereissati",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Sinhá Sabóia",
+    "endereco": "Avenida Senador Fernandes Távora",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.334978,
+     -3.709182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692487729",
+    "nome": "Escola Trajano de Medeiros",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Alto da Expectativa",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.349009,
+     -3.678335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1345190003",
+    "nome": "Escola Vereador José Maria Félix de Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.495959,
+     -3.773971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692645963",
+    "nome": "Escola Vicente Antenor Ferreira Gomes de Educação Infantil e Ensino Fundamental",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Rafael Arruda",
+    "endereco": "Rua Urias Gomes, 357",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.667989,
+     -3.835009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1569566698",
+    "nome": "Escola de Tempo Integral Campelo Costa",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.345995,
+     -3.676399
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1446476774",
+    "nome": "Escola de Tempo Integral Leonel Brizola",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.374306,
+     -3.667321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-4642168964",
+    "nome": "Escolinha Três Irmãs",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "Cohab I",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.332422,
+     -3.708325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-692440277",
+    "nome": "Estação Juventude Padre Albani Linhares",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Cohab I",
+    "endereco": "Rua Manoel Torres",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.331837,
+     -3.70773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-4760266509",
+    "nome": "Ethos Sobral",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Privada",
+    "bairro": "",
+    "endereco": "Avenida do Contorno",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.357121,
+     -3.679165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469214989",
+    "nome": "Palácio de Ciências e Linguas Estrangeiras de Sobral",
+    "grupo": "educacao",
+    "tipo": "Escola",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Coronel Rangel",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.351466,
+     -3.687952
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-965927936",
+    "nome": "CSF Dr. José Mendes Mont'Alverne",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Pedrinhas",
+    "endereco": "Rua Benjamim, 62",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340739,
+     -3.688232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1384366210",
+    "nome": "CSF Gerardo Carneiro Hardy",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.35776,
+     -3.689091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1123621703",
+    "nome": "CSF Inácio Rodrigues Lima",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "Mo-Fr 07:00-17:00",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.372761,
+     -3.665476
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-9741801598",
+    "nome": "Centro de Saúde da Familía do Salgado dos Machados",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344269,
+     -3.776004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-756941667",
+    "nome": "Centro de Saúde da Família Dona Maria Eglantine Ponte Guimarães",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.346945,
+     -3.6961
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-693650743",
+    "nome": "Centro de Saúde da Família Doutor Guarani Mont'Alverne",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Cohab II",
+    "endereco": "Rua Artemisía",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.331316,
+     -3.703572
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-756596400",
+    "nome": "Centro de Saúde da Família Dr. José Nilson Ferreira Gomes",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Novo Recanto",
+    "endereco": "Avenida João Paulo II, Quadra 4",
+    "telefone": "+55 88 3613 2434",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.33975,
+     -3.662979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-6407771230",
+    "nome": "Centro de Saúde da Família Maria Adeodato",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Expectativa",
+    "endereco": "Rua Eva",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.349449,
+     -3.676266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-549212821",
+    "nome": "Centro de Saúde da Família Terezinha Neves de Vasconcelos",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.351815,
+     -3.68133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1125843329",
+    "nome": "PSF Terrenos Novos II",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.374103,
+     -3.672549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-12415606179",
+    "nome": "Posto de Saúde da Familia da Coelce",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Dom José",
+    "endereco": "Av. Sen Ermirio de Moraes",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.363892,
+     -3.691186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-735371717",
+    "nome": "Unidade Mista de Saúde Doutor Thomaz Corrêa Aragão",
+    "grupo": "saude",
+    "tipo": "Centro de Saúde da Família",
+    "rede": "Pública",
+    "bairro": "Cohab I",
+    "endereco": "Rua Inês de Vasconcelos",
+    "telefone": "+55 88 3614 3364",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.333076,
+     -3.708906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-9818581621",
+    "nome": "CRIS",
+    "grupo": "saude",
+    "tipo": "Centro especializado",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "Rua Oriano Mendes",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.344641,
+     -3.687371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1121230974",
+    "nome": "Centro de Reabilitação de Sobral",
+    "grupo": "saude",
+    "tipo": "Centro especializado",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Anahid Andrade",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.352437,
+     -3.692615
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-469554465",
+    "nome": "Policlínica Bernardo Félix da Silva",
+    "grupo": "saude",
+    "tipo": "Centro especializado",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Avenida Monsenhor Aloísio Pinto",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.34253,
+     -3.707529
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-10962610909",
+    "nome": "CLIZA Clínica Santa Izabel",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "",
+    "endereco": "Rua Idelfonso de Holanda Cavalcante",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.352264,
+     -3.682107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1118128472",
+    "nome": "Clinidor",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "Pedrinhas",
+    "endereco": "Avenida Euripedes Ferreira Gomes, 334",
+    "telefone": "+55 88 3613-3030",
+    "horario": "Mo-Fr 07:00-20:00",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340257,
+     -3.686018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-736348299",
+    "nome": "Clínica São Lucas",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Rua Doutor Monte, 800",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.347642,
+     -3.687693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-10962609806",
+    "nome": "Fertiliza",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "",
+    "endereco": "Rua Idelfonso de Holanda Cavalcante, 50",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.352198,
+     -3.682203
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-736348302",
+    "nome": "Laboratório Clínico de Sobral",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Não informada",
+    "bairro": "Centro",
+    "endereco": "Rua Jornalista Deolindo Barreto, 296",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.348401,
+     -3.687771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "node-10962610910",
+    "nome": "PRONUTRIR Sobral ONCOLOGIA",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "",
+    "endereco": "Rua Idelfonso de Holanda Cavalcante, 10",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.3523,
+     -3.682212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1118357041",
+    "nome": "São Lucas Medical Center",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "Cidade Gerardo Cristino de Menezes",
+    "endereco": "Avenida Monsenhor Aloísio Pinto, 1362",
+    "telefone": "",
+    "horario": "Mo-Sa 06:00-20:00",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.343964,
+     -3.706183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1123618430",
+    "nome": "Vila Clinic",
+    "grupo": "saude",
+    "tipo": "Clínica",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Rua Doutor Figueiredo Rodrigues, 573",
+    "telefone": "",
+    "horario": "Mo-Fr 07:00-18:00",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.346173,
+     -3.684095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1123116057",
+    "nome": "Hospital Doutor Estevam",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Pública",
+    "bairro": "Centro",
+    "endereco": "Rua Coronel João Barbosa",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.346729,
+     -3.683777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-1122922938",
+    "nome": "Hospital Doutor Francisco Alves",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Não informada",
+    "bairro": "Centro",
+    "endereco": "Rua Paulo Aragão",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.345734,
+     -3.685745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "relation-10979461",
+    "nome": "Hospital Regional Norte",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Não informada",
+    "bairro": "Junco",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.36866,
+     -3.676414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-259844499",
+    "nome": "Hospital de São José do Torto",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Pública",
+    "bairro": "",
+    "endereco": "Rua João Inácio",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.61859,
+     -3.786557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-130437368",
+    "nome": "Hospital do Coração",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.336844,
+     -3.685865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-603130198",
+    "nome": "Santa Casa de Misericórdia de Sobral",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Não informada",
+    "bairro": "",
+    "endereco": "",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.358901,
+     -3.692919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-693650753",
+    "nome": "Unimed Sobral",
+    "grupo": "saude",
+    "tipo": "Hospital",
+    "rede": "Privada",
+    "bairro": "Centro",
+    "endereco": "Rua Anahid Andrade, 370",
+    "telefone": "+55 88 3112 3300",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.352246,
+     -3.690913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-965927937",
+    "nome": "SAMU",
+    "grupo": "saude",
+    "tipo": "SAMU",
+    "rede": "Pública",
+    "bairro": "Derby Club",
+    "endereco": "Avenida Doutor Guarani, 340",
+    "telefone": "",
+    "horario": "",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.340603,
+     -3.681777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "way-539014055",
+    "nome": "Unidade de Pronto Atendimento (UPA) Hugo Mendes Parente",
+    "grupo": "saude",
+    "tipo": "UPA",
+    "rede": "Pública",
+    "bairro": "Cidade Gerardo Cristino de Menezes",
+    "endereco": "Avenida Moacir Lima Feijão",
+    "telefone": "",
+    "horario": "24/7",
+    "fonte": "OpenStreetMap"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -40.34188,
+     -3.707144
+    ]
+   }
+  }
+ ]
+}
